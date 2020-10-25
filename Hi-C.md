@@ -36,4 +36,4 @@
 ## Software
 | Software | Language | Description | Source | Usage example |
 |---|---|---|---|---|
-| `average_rabl_share.py` | python | Custom script to plot average Rabl configuration plots for: 1) all pairs of chromosomes; 2) all trans contacts of a particular chromosome | https://gist.github.com/i-pletenev/f86df64de4c7b589f64037a0de174994 | 
+| `average_rabl_share.py` | python | Custom script to plot average Rabl configuration plots for: 1) all pairs of chromosomes; 2) all trans contacts of a particular chromosome | [link](https://gist.github.com/i-pletenev/f86df64de4c7b589f64037a0de174994) | 
