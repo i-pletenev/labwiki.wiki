@@ -15,7 +15,7 @@
 # Common software
 | Software | Access | Description | Source | Usage example |
 |---|---|---|---|---|
-|`cooler`| CLI + python API | A support library for `.cool` format (commonly used format to store Hi-C data). | https://github.com/open2c/cooler |
+|`cooler`| CLI + python API | A support library for `.cool` format (commonly used format to store Hi-C data). | [link](https://github.com/open2c/cooler) |
 
 # Data preprocessing
 | Software | Language | Description | Source | Usage example |
