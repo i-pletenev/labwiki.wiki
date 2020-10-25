@@ -24,6 +24,13 @@
 | `distiller-nf` | nextflow |---| https://github.com/open2c/distiller-nf | [here](#distiller-nf)
 ## Practice
 ### distiller-nf
+
 # TAD calling
+
 # Compartment calling
+
 # Scaling plots
+
+# Rabl configuration
+Rabl configuration is when chromosomes are located in parallel to each other (see. fig)
+![Kiku](/home/pletenev/Pictures/Screenshot_2020-10-25_23-01-23.png)
