@@ -2,8 +2,6 @@
 1. [Core papers](#Core-papers)
 1. [Common software](#Common-software)
 1. [Data preprocessing](#Data-preprocessing)
-   * [Software](##Software)
-   * [Practice](##Practice)
 1. [TAD calling](#TAD-calling)
 1. [Compartment calling](#Compartment-calling)
 1. [Scaling plots](#Scaling-plots)
