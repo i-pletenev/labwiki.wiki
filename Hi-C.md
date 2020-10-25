@@ -5,6 +5,7 @@
 1. [TAD calling](#TAD-calling)
 1. [Compartment calling](#Compartment-calling)
 1. [Scaling plots](#Scaling-plots)
+1. [Rabl configuration](#Rabl-configuration)
 
 # Core papers
 | Title (with link) | Description |
@@ -32,5 +33,7 @@
 # Scaling plots
 
 # Rabl configuration
-Rabl configuration is when chromosomes are located in parallel to each other (see. fig)
-![Kiku](/home/pletenev/Pictures/Screenshot_2020-10-25_23-01-23.png)
+## Software
+| Software | Language | Description | Source | Usage example |
+|---|---|---|---|---|
+| `average_rabl_share.py` | python | Custom script to plot average Rabl configuration plots for: 1) all pairs of chromosomes; 2) all trans contacts of a particular chromosome | https://gist.github.com/i-pletenev/f86df64de4c7b589f64037a0de174994 | 
