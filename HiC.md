@@ -18,11 +18,10 @@
 |`cooler`| python and bash | A support library for `.cool` format (commonly used format to store Hi-C data). | https://github.com/open2c/cooler |
 
 # Data preprocessing
- 
-## Software
 | Software | Language | Description | Source | Usage example |
 |---|---|---|---|---|
 | `distiller-nf` | nextflow |---| https://github.com/open2c/distiller-nf | [here](#distiller-nf)
+
 ## Practice
 ### distiller-nf
 
