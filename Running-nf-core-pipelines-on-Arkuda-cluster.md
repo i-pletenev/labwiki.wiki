@@ -1,5 +1,8 @@
 Here's the instruction on how to run [nf-core pipelines](https://nf-co.re/pipelines) on Arkuda cluster
 # Running the pipeline
+> **_NOTE:_** All commands are to be executed on a cluster **HEAD NODE**, not via qsub. Nextflow sends tasks to computing nodes by himself. He's your little bioinformatician, which does all the dirty work for you :)
+
+
 > **_NOTE:_**  Make sure you have nextflow accessible. For example, I have it installed in a separate conda environment, which I activate prior to running a pipeline.
 1. Run **screen** (ctrl-a-d to detach) <br>
 `screen -S <screen_name>`
